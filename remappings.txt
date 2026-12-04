@@ -2,5 +2,6 @@ infinity-core/=lib/infinity-core/
 ds-test/=lib/infinity-core/lib/forge-std/lib/ds-test/src/
 forge-std/=lib/infinity-core/lib/forge-std/src/
 openzeppelin-contracts/=lib/infinity-core/lib/openzeppelin-contracts/
+@openzeppelin/=lib/infinity-core/lib/openzeppelin-contracts/
 solmate/=lib/infinity-core/lib/solmate/
 permit2/=lib/permit2
